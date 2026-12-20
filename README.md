@@ -40,6 +40,7 @@
 - [Cadence Web](https://github.com/uber/cadence-web) - Web UI for visualizing workflows on Cadence
 - [Temporal Web](https://github.com/temporalio/web) - This web UI is used to view workflows from [Temporalio](https://github.com/temporalio/temporal), see what's running, and explore and debug workflow executions.
 - [Cadence Lint](https://github.com/sagikazarmark/cadencelint) [Golang]
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 # Sample Code
 - [Cadence Golang Samples](https://github.com/uber-common/cadence-samples)
